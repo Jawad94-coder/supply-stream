@@ -21,7 +21,7 @@ export default function SupplyChainPage() {
               <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor">
                 <path d="M12 2C8 2 4 4 4 8c0 5 8 12 8 12s8-7 8-12c0-4-4-6-8-6zm0 9.5a2.5 2.5 0 110-5 2.5 2.5 0 010 5z" />
               </svg>
-              <span>Strategic Sourcing</span>
+              <span>Carrier Coordination</span>
             </div>
             <span className="supplychain-banner-sep">|</span>
             <div className="supplychain-banner-item">
@@ -37,49 +37,40 @@ export default function SupplyChainPage() {
       <section className="supplychain-overview">
         <div className="container">
           <div className="supplychain-section-label">OVERVIEW</div>
-          <h2 className="supplychain-section-title">Integrated Supply Chain Management</h2>
+          <h2 className="supplychain-section-title">Freight Coordination for Your Supply Chain</h2>
           <p className="supplychain-section-desc">
-            Supply Stream Corp delivers end-to-end supply chain solutions that
-            streamline your operations from procurement to delivery. Our integrated
-            approach combines strategic planning, technology, and execution to
-            create a resilient and efficient supply chain.
+            Supply Stream Corp is a freight broker. We plan and book the trucking side of your supply chain, matching each load with a vetted carrier and keeping you updated from pickup to delivery.
           </p>
           <p className="supplychain-callout">
-            From raw material sourcing to final-mile delivery, we provide the
-            infrastructure and expertise to manage every link in your supply
-            chain so you can focus on growing your business.
+            We handle the freight so you can focus on growing your business.
           </p>
           <div className="supplychain-grid">
             <div className="supplychain-card">
               <div className="supplychain-card-icon">SP</div>
-              <h3 className="supplychain-card-title">Strategic Planning</h3>
+              <h3 className="supplychain-card-title">Shipment Planning</h3>
               <p className="supplychain-card-text">
-                Comprehensive supply chain strategy development including network
-                design, demand forecasting, and inventory optimization.
+                We help you choose the right equipment, lane and timing for each shipment.
               </p>
             </div>
             <div className="supplychain-card">
               <div className="supplychain-card-icon">PR</div>
-              <h3 className="supplychain-card-title">Procurement &amp; Sourcing</h3>
+              <h3 className="supplychain-card-title">Carrier Sourcing</h3>
               <p className="supplychain-card-text">
-                Strategic sourcing and supplier management to secure quality
-                materials at competitive prices while minimizing risk.
+                We find and vet carriers for your lanes at competitive rates.
               </p>
             </div>
             <div className="supplychain-card">
               <div className="supplychain-card-icon">IN</div>
-              <h3 className="supplychain-card-title">Inventory Management</h3>
+              <h3 className="supplychain-card-title">Partner Warehousing</h3>
               <p className="supplychain-card-text">
-                Real-time inventory tracking and optimization to reduce carrying
-                costs while ensuring product availability.
+                Storage and cross-docking through vetted partner warehouses when your freight needs it.
               </p>
             </div>
             <div className="supplychain-card">
               <div className="supplychain-card-icon">DI</div>
               <h3 className="supplychain-card-title">Distribution &amp; Fulfillment</h3>
               <p className="supplychain-card-text">
-                Efficient distribution network management including warehousing,
-                order fulfillment, and last-mile delivery coordination.
+                Delivery coordination with the carriers we book, from pickup to proof of delivery.
               </p>
             </div>
           </div>
@@ -92,19 +83,15 @@ export default function SupplyChainPage() {
           <h2 className="supplychain-section-title">Why Supply Stream Corp for Your Supply Chain?</h2>
           <div className="supplychain-grid supplychain-grid-3">
             <div className="supplychain-card">
-              <h3 className="supplychain-card-title">Integrated Technology Platform</h3>
+              <h3 className="supplychain-card-title">Load Updates</h3>
               <p className="supplychain-card-text">
-                Advanced supply chain technology providing real-time visibility,
-                analytics, and control across your entire supply chain network
-                from a single dashboard.
+                We check in with carriers and send you status updates and documents for every load.
               </p>
             </div>
             <div className="supplychain-card">
-              <h3 className="supplychain-card-title">Proven Cost Reduction</h3>
+              <h3 className="supplychain-card-title">Competitive Rates</h3>
               <p className="supplychain-card-text">
-                Proven methodologies to identify and eliminate inefficiencies,
-                reducing total supply chain costs while maintaining service
-                quality and delivery performance.
+                We compare carrier options on each lane to keep your freight costs down.
               </p>
             </div>
             <div className="supplychain-card">
@@ -122,7 +109,7 @@ export default function SupplyChainPage() {
         <div className="container">
           <div className="supplychain-cta-inner">
             <span className="supplychain-cta-badge">GET STARTED</span>
-            <h2 className="supplychain-cta-title">Transform Your Supply Chain</h2>
+            <h2 className="supplychain-cta-title">Simplify Your Freight</h2>
             <p className="supplychain-cta-text">
               Partner with Supply Stream Corp to build a more resilient, efficient,
               and cost-effective supply chain. Contact our team today for a

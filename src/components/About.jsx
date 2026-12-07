@@ -1,9 +1,7 @@
 const regions = [
-  { id: 'americas', name: 'Americas', count: '4' },
-  { id: 'state', name: 'State', count: '48' },
-  { id: 'canada', name: 'Canada', count: '2' },
-  { id: 'cross_border', name: 'Cross Border', count: '3' },
-  { id: 'mexico', name: 'Mexico', count: '1' },
+  { id: 'state', name: 'USA', count: '48', unit: 'contiguous states' },
+  { id: 'canada', name: 'Canada', count: 'CA', unit: 'cross-border' },
+  { id: 'mexico', name: 'Mexico', count: 'MX', unit: 'cross-border' },
 ];
 
 export default function About() {
@@ -33,7 +31,7 @@ export default function About() {
                       <p>{region.name}</p>
                       <div className="about-us-content-map-marker-item-content">
                         <p>{region.count}</p>
-                        <span>bases</span>
+                        <span>{region.unit}</span>
                       </div>
                     </div>
                     <div className="about-us-content-map-marker-item-bg"></div>

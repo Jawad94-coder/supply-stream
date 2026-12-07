@@ -57,11 +57,9 @@ export default function Hazmat() {
           <div className="hazmat-section-label">OVERVIEW</div>
           <h2 className="hazmat-section-title">Safe, Compliant, Fully Controlled</h2>
           <p className="hazmat-section-desc">
-            Supply Stream Corp provides specialized hazardous materials
-            transportation services designed to ensure full safety, compliance,
-            and operational control. From classification and documentation to
-            secure transport and emergency response planning, we manage every
-            stage with precision and care.
+            We coordinate hazmat shipments with carriers that hold the required
+            hazmat endorsements, insurance and safety records. We help with
+            documentation and keep you updated from pickup to delivery.
           </p>
         </div>
       </section>
@@ -71,13 +69,6 @@ export default function Hazmat() {
           <div className="hazmat-section-label">HAZMAT CLASSES HANDLED</div>
           <h2 className="hazmat-section-title">Hazmat Classes Handled</h2>
           <div className="hazmat-grid">
-            <div className="hazmat-card">
-              <div className="hazmat-card-icon">C1</div>
-              <h3 className="hazmat-card-title">Class 1: Explosives</h3>
-              <p className="hazmat-card-text">
-                Secure transport with strict safety controls and route planning.
-              </p>
-            </div>
             <div className="hazmat-card">
               <div className="hazmat-card-icon">C2</div>
               <h3 className="hazmat-card-title">Class 2: Gases</h3>
@@ -109,10 +100,10 @@ export default function Hazmat() {
           <h2 className="hazmat-section-title">Why Choose Us</h2>
           <div className="hazmat-grid hazmat-grid-4">
             <div className="hazmat-card">
-              <h3 className="hazmat-card-title">Certified Hazmat Expertise</h3>
+              <h3 className="hazmat-card-title">Hazmat-Qualified Carriers</h3>
               <p className="hazmat-card-text">
-                DOT, EPA, and OSHA compliant professionals managing every
-                shipment with certified knowledge and experience.
+                We book carriers that hold the required hazmat endorsements,
+                insurance and safety records for each load.
               </p>
             </div>
             <div className="hazmat-card">

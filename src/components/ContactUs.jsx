@@ -79,6 +79,10 @@ export default function ContactUs() {
                 <h3>Email Us</h3>
                 <p>info@supplystreamcorp.com</p>
               </div>
+              <div className="contact-info-card">
+                <h3>Call Us</h3>
+                <p><a href="tel:+13472058368">+1 (347) 205-8368</a></p>
+              </div>
             </div>
 
             {/* Right - Form */}
@@ -103,8 +107,8 @@ export default function ContactUs() {
                         <input type="email" id="email" name="email" placeholder="john@company.com" required value={formData.email} onChange={handleChange} />
                       </div>
                       <div className="cf-group">
-                        <label htmlFor="phone">Phone <span className="cf-req">*</span></label>
-                        <input type="text" id="phone" name="phone" placeholder="+1 (555) 123-4567" required value={formData.phone} onChange={handleChange} />
+                        <label htmlFor="phone">Phone</label>
+                        <input type="text" id="phone" name="phone" placeholder="+1 (555) 123-4567" value={formData.phone} onChange={handleChange} />
                       </div>
                     </div>
                   </div>
@@ -122,8 +126,8 @@ export default function ContactUs() {
                       </div>
                     </div>
                     <div className="cf-group cf-group-full">
-                      <label htmlFor="address">Address <span className="cf-req">*</span></label>
-                      <input type="text" id="address" name="address" placeholder="Street, City, Postal Code" required value={formData.address} onChange={handleChange} />
+                      <label htmlFor="address">Address</label>
+                      <input type="text" id="address" name="address" placeholder="Street, City, Postal Code" value={formData.address} onChange={handleChange} />
                     </div>
                   </div>
 

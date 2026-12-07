@@ -11,7 +11,7 @@ export default function LoadTracking() {
             <span className="lt-hero-badge">LOAD TRACKING</span>
             <h1 className="lt-hero-title">Track Your Shipment</h1>
             <p className="lt-hero-subtitle">
-              Real-time visibility for your freight across all transport modes.
+              Track your load: email <a href="mailto:info@supplystreamcorp.com">info@supplystreamcorp.com</a> or call <a href="tel:+13472058368">+1 (347) 205-8368</a> with your load number, and our team will send a live update.
             </p>
           </div>
         </div>
@@ -23,7 +23,7 @@ export default function LoadTracking() {
       <section className="lt-quote">
         <div className="container">
           <div className="lt-section-label">REQUEST A QUOTE</div>
-          <h2 className="lt-section-title">Get an Instant Freight Quote</h2>
+          <h2 className="lt-section-title">Get a Freight Quote</h2>
           <p className="lt-section-desc">
             Choose your shipping mode and receive a competitive rate from our team.
           </p>
@@ -55,7 +55,7 @@ export default function LoadTracking() {
                 </svg>
               </div>
               <h3 className="lt-quote-card-title">Warehousing</h3>
-              <p className="lt-quote-card-text">Strategic storage and distribution solutions with real-time inventory management.</p>
+              <p className="lt-quote-card-text">Storage and distribution through vetted partner warehouses.</p>
               <span className="lt-quote-card-link">Get Quote &rarr;</span>
             </Link>
           </div>
@@ -66,7 +66,7 @@ export default function LoadTracking() {
       <section className="lt-features">
         <div className="container">
           <div className="lt-section-label">WHY TRACK WITH US</div>
-          <h2 className="lt-section-title">Total Visibility Across Every Shipment</h2>
+          <h2 className="lt-section-title">Stay Updated on Every Shipment</h2>
           <div className="lt-features-grid">
             <div className="lt-feature-card">
               <div className="lt-feature-icon">
@@ -74,8 +74,8 @@ export default function LoadTracking() {
                   <path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7m0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5" />
                 </svg>
               </div>
-              <h3 className="lt-feature-title">Real-Time GPS Tracking</h3>
-              <p className="lt-feature-text">Live location updates for your shipments with detailed milestone tracking.</p>
+              <h3 className="lt-feature-title">Live Load Updates</h3>
+              <p className="lt-feature-text">We check in with the carrier and send you location and milestone updates on request.</p>
             </div>
             <div className="lt-feature-card">
               <div className="lt-feature-icon">
@@ -83,8 +83,8 @@ export default function LoadTracking() {
                   <path d="M20 2H4c-1.1 0-2 .9-2 2v18l4-4h14c1.1 0 2-.9 2-2V4c0-1.1-.9-2-2-2z" />
                 </svg>
               </div>
-              <h3 className="lt-feature-title">Instant Status Alerts</h3>
-              <p className="lt-feature-text">Proactive notifications for every event from pickup through delivery.</p>
+              <h3 className="lt-feature-title">Status Updates</h3>
+              <p className="lt-feature-text">We let you know at pickup, in transit and at delivery.</p>
             </div>
             <div className="lt-feature-card">
               <div className="lt-feature-icon">
@@ -92,8 +92,8 @@ export default function LoadTracking() {
                   <path d="M19 3H5c-1.1 0-2 .9-2 2v14c0 1.1.9 2 2 2h14c1.1 0 2-.9 2-2V5c0-1.1-.9-2-2-2m-7 14l-5-5 1.41-1.41L12 14.17l7.59-7.59L21 8z" />
                 </svg>
               </div>
-              <h3 className="lt-feature-title">Document Management</h3>
-              <p className="lt-feature-text">Access all shipping documents, proofs of delivery, and reports in one place.</p>
+              <h3 className="lt-feature-title">Shipping Documents</h3>
+              <p className="lt-feature-text">We email your BOL, proof of delivery and other documents when you need them.</p>
             </div>
             <div className="lt-feature-card">
               <div className="lt-feature-icon">
@@ -101,8 +101,8 @@ export default function LoadTracking() {
                   <path d="M19.43 12.98c.04-.32.07-.64.07-.98s-.03-.66-.07-.98l2.11-1.65c.19-.15.24-.42.12-.64l-2-3.46c-.12-.22-.39-.3-.61-.22l-2.49 1c-.52-.4-1.08-.73-1.69-.98l-.38-2.65C14.46 2.18 14.25 2 14 2h-4c-.25 0-.46.18-.49.42l-.38 2.65c-.61.25-1.17.59-1.69.98l-2.49-1c-.23-.09-.49 0-.61.22l-2 3.46c-.13.22-.07.49.12.64l2.11 1.65c-.04.32-.07.65-.07.98s.03.66.07.98l-2.11 1.65c-.19.15-.24.42-.12.64l2 3.46c.12.22.39.3.61.22l2.49-1c.52.4 1.08.73 1.69.98l.38 2.65c.03.24.24.42.49.42h4c.25 0 .46-.18.49-.42l.38-2.65c.61-.25 1.17-.59 1.69-.98l2.49 1c.23.09.49 0 .61-.22l2-3.46c.12-.22.07-.49-.12-.64l-2.11-1.65zM12 15.5c-1.93 0-3.5-1.57-3.5-3.5s1.57-3.5 3.5-3.5 3.5 1.57 3.5 3.5-1.57 3.5-3.5 3.5z" />
                 </svg>
               </div>
-              <h3 className="lt-feature-title">Multi-Modal Support</h3>
-              <p className="lt-feature-text">Track OTR, air, and ocean shipments from a single centralized dashboard.</p>
+              <h3 className="lt-feature-title">Every Load We Book</h3>
+              <p className="lt-feature-text">Updates for OTR, FTL, LTL and drayage loads.</p>
             </div>
           </div>
         </div>
@@ -115,7 +115,7 @@ export default function LoadTracking() {
             <span className="lt-cta-badge">GET STARTED</span>
             <h2 className="lt-cta-title">Ready to Ship?</h2>
             <p className="lt-cta-text">
-              Get a competitive freight quote in minutes. Our logistics team is ready to support your shipping needs.
+              Get a competitive freight quote from our team. Our logistics team is ready to support your shipping needs.
             </p>
             <div className="lt-cta-actions">
               <Link to="/contact-us" className="lt-cta-btn lt-cta-btn-primary">

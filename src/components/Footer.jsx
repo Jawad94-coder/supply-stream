@@ -41,7 +41,7 @@ export default function Footer() {
             <div className="footer-brand">
               <img src="/assets/images/yl-logo.png" alt="Supply Stream Corp" className="footer-logo" />
               <p className="footer-brand-desc">
-                Global logistics &amp; supply chain management — delivering world-class service everywhere.
+                Freight brokerage and logistics across the U.S., Canada and Mexico.
               </p>
             </div>
             <div className="footer-col">
@@ -111,7 +111,7 @@ export default function Footer() {
               <Link to="/privacy-policy">Privacy Policy</Link>
               <Link to="/terms-and-conditions">Terms &amp; Conditions</Link>
             </div>
-            <p className="footer-copy">&copy; 2025 Supply Stream Corp. All rights reserved.</p>
+            <p className="footer-copy">&copy; {new Date().getFullYear()} Supply Stream Corp. All rights reserved.</p>
             <button className="scroll-top visible" onClick={scrollToTop} aria-label="Scroll to top">
               <i className="fas fa-chevron-up"></i>
             </button>

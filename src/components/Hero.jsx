@@ -18,6 +18,9 @@ export default function Hero() {
             <span className="hero-title-line">Your Supply Chain</span>
             <span className="hero-title-line hero-title-line-accent">Simplified.</span>
           </h1>
+          <p className="hero-tagline" style={{ color: 'rgba(255,255,255,0.85)', fontSize: 'clamp(1rem, 2vw, 1.25rem)', margin: '16px 0 28px' }}>
+            Maximizing your loads. Minimizing your stress.
+          </p>
           <div className="hero-actions">
             <a href="#services" className="hero-btn hero-btn-primary">Explore Solutions</a>
             <a href="#industries" className="hero-btn hero-btn-secondary">View Industries</a>

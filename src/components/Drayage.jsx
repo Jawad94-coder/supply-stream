@@ -10,11 +10,11 @@ export default function Drayage() {
             <h1 className="drayage-hero-title">Drayage Solutions</h1>
             <p className="drayage-hero-subtitle">
               Seamless container drayage services connecting ports, rail terminals,
-              and warehouses with reliable last-mile delivery across the country.
+              and warehouses through our vetted drayage carriers.
             </p>
             <div className="drayage-hero-tags">
               <span className="drayage-hero-tag">Port-to-Door Delivery</span>
-              <span className="drayage-hero-tag">Real-Time Tracking</span>
+              <span className="drayage-hero-tag">Load Updates</span>
               <span className="drayage-hero-tag">24/7 Dispatch</span>
             </div>
             <img
@@ -38,7 +38,7 @@ export default function Drayage() {
               <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor">
                 <path d="M12 2C8 2 4 4 4 8c0 5 8 12 8 12s8-7 8-12c0-4-4-6-8-6zm0 9.5a2.5 2.5 0 110-5 2.5 2.5 0 010 5z" />
               </svg>
-              <span>Real-Time Tracking</span>
+              <span>Load Updates</span>
             </div>
             <span className="drayage-banner-sep">|</span>
             <div className="drayage-banner-item">
@@ -73,8 +73,7 @@ export default function Drayage() {
               <div className="drayage-card-icon">PI</div>
               <h3 className="drayage-card-title">Pier Pickup & Delivery</h3>
               <p className="drayage-card-text">
-                Efficient container pickup from marine terminals with real-time
-                chassis availability and appointment scheduling to minimize wait
+                Efficient container pickup from marine terminals with chassis availability and appointment scheduling to minimize wait
                 times and demurrage charges.
               </p>
             </div>
@@ -100,8 +99,8 @@ export default function Drayage() {
               <div className="drayage-card-icon">EX</div>
               <h3 className="drayage-card-title">Expedited Drayage</h3>
               <p className="drayage-card-text">
-                Time-critical container moves with priority handling, dedicated
-                drivers, and proactive communication to meet tight delivery
+                Time-critical container moves with priority handling, vetted
+                carriers, and proactive communication to meet tight delivery
                 windows.
               </p>
             </div>
@@ -137,8 +136,7 @@ export default function Drayage() {
             </div>
           </div>
           <p className="drayage-section-desc">
-            Our facilities and processes are designed to ensure full compliance,
-            safety, and control across all storage and transportation operations.
+            We work with carriers and partner facilities that meet safety and compliance requirements for every load.
           </p>
         </div>
       </section>
@@ -163,17 +161,16 @@ export default function Drayage() {
               </p>
             </div>
             <div className="drayage-card">
-              <h3 className="drayage-card-title">Extensive Equipment Network</h3>
+              <h3 className="drayage-card-title">Vetted Carrier Network</h3>
               <p className="drayage-card-text">
-                Well-maintained chassis and transport fleet ensuring availability
-                and reduced operational delays.
+                Our vetted drayage carriers bring the chassis and equipment your
+                containers need, reducing delays.
               </p>
             </div>
             <div className="drayage-card">
-              <h3 className="drayage-card-title">Real-Time Visibility</h3>
+              <h3 className="drayage-card-title">Shipment Updates</h3>
               <p className="drayage-card-text">
-                Advanced tracking systems and continuous updates keep you informed
-                throughout the entire shipment journey.
+                We check in with the carrier and keep you informed from pickup to delivery.
               </p>
             </div>
           </div>

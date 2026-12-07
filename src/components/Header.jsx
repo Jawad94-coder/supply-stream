@@ -69,7 +69,7 @@ export default function Header() {
               </li>
               <li className="nav-item has-mega">
                 <a className="nav-link" onClick={handleNavClick}>
-                  Transportation Domain <i className="fas fa-chevron-down nav-arrow"></i>
+                  Freight Services <i className="fas fa-chevron-down nav-arrow"></i>
                 </a>
                 <div className="mega-menu">
                   <div className="mega-menu-inner">

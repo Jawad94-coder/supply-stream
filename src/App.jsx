@@ -87,9 +87,32 @@ function HomePage() {
   );
 }
 
+const PAGE_TITLES = {
+  '/': 'Supply Stream Corp – Freight Brokerage in Brooklyn, NY',
+  '/load-tracking': 'Load Tracking',
+  '/about-us': 'About Us',
+  '/contact-us': 'Contact Us',
+  '/otr': 'OTR Trucking Services',
+  '/services/drayage': 'Drayage Services',
+  '/services/ftl': 'FTL Freight Services',
+  '/services/hazmat': 'Hazmat Freight Services',
+  '/services/warehousing': 'Warehousing Services',
+  '/services/warehousing-storage': 'Warehousing & Storage',
+  '/services/transportation': 'Transportation Services',
+  '/services/supply-chain': 'Supply Chain Services',
+  '/services/end-to-end': 'End-to-End Freight Services',
+  '/privacy-policy': 'Privacy Policy',
+  '/terms-and-conditions': 'Terms & Conditions',
+  '/sitemap': 'Sitemap',
+};
+
 function ScrollToTop() {
   const { pathname } = useLocation();
-  useEffect(() => { window.scrollTo(0, 0); }, [pathname]);
+  useEffect(() => {
+    window.scrollTo(0, 0);
+    const t = PAGE_TITLES[pathname];
+    document.title = !t || pathname === '/' ? PAGE_TITLES['/'] : `${t} | Supply Stream Corp – Brooklyn, NY`;
+  }, [pathname]);
   return null;
 }
 

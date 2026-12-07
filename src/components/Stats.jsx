@@ -1,11 +1,9 @@
 import { useEffect, useRef } from 'react';
 
 const stats = [
-  { value: 10, label: 'Distribution Centers & Offices', suffix: '', type: 'number' },
-  { value: 3, label: 'Countries & Regions', suffix: '', type: 'number' },
-  { value: 500, label: 'USA WAREHOUSING PARTNERS', suffix: '', type: 'number' },
-  { value: 99, label: 'Customer Retention', suffix: '%', type: 'percent' },
-  { value: 98, label: 'On-Time Delivery', suffix: '%', type: 'percent' },
+  { value: 2023, label: 'Founded · Brooklyn, NY', suffix: '', type: 'number' },
+  { value: 48, label: 'Contiguous States Covered', suffix: '', type: 'number' },
+  { value: 3, label: 'Countries · USA · Canada · Mexico', suffix: '', type: 'number' },
 ];
 
 const radius = 54;

@@ -17,14 +17,14 @@ export default function Warehousing() {
           <div className="warehousing-banner-inner">
             <div className="warehousing-banner-item">
               <span className="warehousing-banner-dot" />
-              <span>Strategic Locations</span>
+              <span>Partner Warehouses</span>
             </div>
             <span className="warehousing-banner-sep">|</span>
             <div className="warehousing-banner-item">
               <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor">
                 <path d="M12 2C8 2 4 4 4 8c0 5 8 12 8 12s8-7 8-12c0-4-4-6-8-6zm0 9.5a2.5 2.5 0 110-5 2.5 2.5 0 010 5z" />
               </svg>
-              <span>Real-Time Visibility</span>
+              <span>Inventory Updates</span>
             </div>
             <span className="warehousing-banner-sep">|</span>
             <div className="warehousing-banner-item">
@@ -43,7 +43,7 @@ export default function Warehousing() {
           <div className="warehousing-section-label">OVERVIEW</div>
           <h2 className="warehousing-section-title">Warehousing Solutions for Modern Supply Chains</h2>
           <p className="warehousing-section-desc">
-            Supply Stream Corp provides comprehensive warehousing solutions designed to optimize inventory management, streamline distribution, and reduce operational costs. Our strategically located facilities, advanced technology systems, and experienced teams ensure your goods are stored, managed, and moved with precision.
+            Through our network of partner warehouses, Supply Stream Corp arranges storage, cross-docking and distribution for your freight, coordinated with the trucking we book for you.
           </p>
           <p className="warehousing-section-desc">
             Whether you need short-term storage, long-term distribution, or value-added services, our warehousing solutions are built to scale with your business and adapt to changing market demands.
@@ -59,10 +59,10 @@ export default function Warehousing() {
             <div className="warehousing-service-card">
               <h3 className="warehousing-service-title">Storage &amp; Inventory Management</h3>
               <p className="warehousing-service-text">
-                Secure, organized storage solutions with real-time inventory tracking, cycle counting, and complete visibility through our warehouse management system.
+                Secure, organized storage through vetted partner warehouses, with inventory tracking and cycle counting handled by the facility.
               </p>
               <ul className="warehousing-service-list">
-                <li>Real-Time WMS Integration</li>
+                <li>Inventory Tracking</li>
                 <li>Cycle Counting &amp; Accuracy</li>
                 <li>Flexible Space Options</li>
                 <li>Inventory Reporting</li>
@@ -100,8 +100,6 @@ export default function Warehousing() {
               <ul className="warehousing-service-list">
                 <li>Cold &amp; Frozen Storage</li>
                 <li>Temperature Monitoring</li>
-                <li>FDA-Compliant Facilities</li>
-                <li>Pharmaceutical Ready</li>
               </ul>
             </div>
           </div>
@@ -114,15 +112,15 @@ export default function Warehousing() {
           <div className="warehousing-section-label">WHY CHOOSE SUPPLY STREAM CORP</div>
           <div className="warehousing-grid warehousing-grid-4">
             <div className="warehousing-card">
-              <h3 className="warehousing-card-title">Strategic Locations</h3>
+              <h3 className="warehousing-card-title">Vetted Partner Facilities</h3>
               <p className="warehousing-card-text">
-                Warehouses positioned near major transportation hubs, ports, and population centers for optimal distribution efficiency.
+                Partner warehouses near major transportation hubs, ports and population centers.
               </p>
             </div>
             <div className="warehousing-card">
-              <h3 className="warehousing-card-title">Technology-Driven Operations</h3>
+              <h3 className="warehousing-card-title">One Point of Contact</h3>
               <p className="warehousing-card-text">
-                Advanced WMS technology providing real-time visibility, automated reporting, and seamless integration with your systems.
+                One team coordinates your storage and trucking, with updates on request.
               </p>
             </div>
             <div className="warehousing-card">
@@ -160,7 +158,7 @@ export default function Warehousing() {
             </div>
             <div className="warehousing-industry-item">
               <h3>Pharmaceutical</h3>
-              <p>cGMP-compliant warehousing with cold chain capabilities for pharmaceutical and life sciences products.</p>
+              <p>Temperature-controlled storage for pharmaceutical products through partner facilities.</p>
             </div>
             <div className="warehousing-industry-item">
               <h3>Automotive</h3>
@@ -181,7 +179,7 @@ export default function Warehousing() {
             <div className="warehousing-section-label">OUR COMMITMENT</div>
             <h2 className="warehousing-section-title warehousing-section-title-light">Warehousing You Can Count On</h2>
             <p className="warehousing-commitment-text">
-              At Supply Stream Corp, we believe warehousing is more than storage — it is a strategic advantage. Our facilities and systems are designed to improve inventory accuracy, reduce handling costs, and accelerate order fulfillment for our clients.
+              At Supply Stream Corp, we believe warehousing is more than storage — it is a strategic advantage. Through vetted partner facilities, we aim to improve inventory accuracy, reduce handling costs, and accelerate order fulfillment for our clients.
             </p>
             <p className="warehousing-commitment-text">
               We are committed to operational excellence, continuous improvement, and building partnerships that help businesses grow.

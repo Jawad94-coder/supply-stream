@@ -21,7 +21,7 @@ export default function EndToEnd() {
               <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor">
                 <path d="M12 2C8 2 4 4 4 8c0 5 8 12 8 12s8-7 8-12c0-4-4-6-8-6zm0 9.5a2.5 2.5 0 110-5 2.5 2.5 0 010 5z" />
               </svg>
-              <span>Global Coverage</span>
+              <span>USA · Canada · Mexico</span>
             </div>
             <span className="endtoend-banner-sep">|</span>
             <div className="endtoend-banner-item">
@@ -39,9 +39,7 @@ export default function EndToEnd() {
           <div className="endtoend-section-label">OVERVIEW</div>
           <h2 className="endtoend-section-title">Seamless Freight Movement From Start to Finish</h2>
           <p className="endtoend-section-desc">
-            Supply Stream Corp delivers comprehensive end-to-end transportation solutions
-            that integrate every leg of your supply chain. From first-mile pickup to
-            final-mile delivery, we coordinate across trucking, rail, air, and ocean
+            Supply Stream Corp coordinates every leg of your shipment. From pickup to delivery, we coordinate trucking and drayage across the U.S., Canada and Mexico
             to ensure your freight arrives on time and on budget.
           </p>
           <p className="endtoend-section-desc">
@@ -55,31 +53,31 @@ export default function EndToEnd() {
               <h3 className="endtoend-card-title">First &amp; Final Mile</h3>
               <p className="endtoend-card-text">
                 Reliable pickup and delivery services that connect your facility to major
-                transportation hubs with precise scheduling and real-time updates.
+                transportation hubs with precise scheduling and regular updates.
               </p>
             </div>
             <div className="endtoend-card">
               <div className="endtoend-card-icon">IM</div>
               <h3 className="endtoend-card-title">Intermodal Solutions</h3>
               <p className="endtoend-card-text">
-                Seamless integration of truck, rail, ocean, and air modes to optimize
+                Truck and rail options matched to your freight to balance
                 cost, speed, and capacity across your supply chain.
               </p>
             </div>
             <div className="endtoend-card">
               <div className="endtoend-card-icon">SC</div>
-              <h3 className="endtoend-card-title">Supply Chain Orchestration</h3>
+              <h3 className="endtoend-card-title">Load Coordination</h3>
               <p className="endtoend-card-text">
-                Centralized planning and execution that coordinates carriers, warehouses,
-                and distribution centers for maximum efficiency.
+                One point of contact that coordinates carriers and partner
+                warehouses for each load.
               </p>
             </div>
             <div className="endtoend-card">
               <div className="endtoend-card-icon">CR</div>
               <h3 className="endtoend-card-title">Cross-Border Logistics</h3>
               <p className="endtoend-card-text">
-                Streamlined customs clearance and cross-border shipping expertise
-                to keep your international freight moving without delays.
+                Cross-border trucking to Canada and Mexico, with customs clearance
+                coordinated through licensed customs brokers.
               </p>
             </div>
           </div>
@@ -105,7 +103,7 @@ export default function EndToEnd() {
             </div>
             <div className="endtoend-service-item">
               <span className="endtoend-service-marker" />
-              <span>Air Freight &amp; Ocean Freight Forwarding</span>
+              <span>LCL Coordination</span>
             </div>
             <div className="endtoend-service-item">
               <span className="endtoend-service-marker" />
@@ -143,17 +141,16 @@ export default function EndToEnd() {
               </p>
             </div>
             <div className="endtoend-card">
-              <h3 className="endtoend-card-title">Advanced Visibility</h3>
+              <h3 className="endtoend-card-title">Shipment Updates</h3>
               <p className="endtoend-card-text">
-                Real-time tracking across all modes with proactive alerts and
-                exception management keeps you in control.
+                We check in with carriers and let you know about any delays so you stay in control.
               </p>
             </div>
             <div className="endtoend-card">
-              <h3 className="endtoend-card-title">Global Network</h3>
+              <h3 className="endtoend-card-title">Carrier Network</h3>
               <p className="endtoend-card-text">
-                Extensive carrier partnerships and strategic hub locations
-                ensure coverage across North America and worldwide.
+                Vetted carrier partnerships cover all 48 contiguous states,
+                plus Canada and Mexico cross-border.
               </p>
             </div>
           </div>

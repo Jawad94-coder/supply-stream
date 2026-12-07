@@ -9,9 +9,7 @@ export default function TransportationPage() {
             <span className="transportation-hero-badge">TRANSPORTATION MANAGEMENT</span>
             <h1 className="transportation-hero-title">Transportation Services</h1>
             <p className="transportation-hero-subtitle">
-              End-to-end transportation management solutions combining multiple
-              modes and carriers to create efficient, cost-effective supply
-              chain strategies for your business.
+              Freight brokerage that matches your shipments with vetted carriers across the U.S., Canada and Mexico.
             </p>
             <img
               src="/assets/images/industry/transportation.png"
@@ -52,18 +50,14 @@ export default function TransportationPage() {
           <div className="transportation-section-label">OVERVIEW</div>
           <h2 className="transportation-section-title">Integrated Transportation Management</h2>
           <p className="transportation-section-desc">
-            Supply Stream Corp delivers comprehensive transportation management
-            services that optimize your entire logistics network. From carrier
-            procurement to route optimization, we handle the complexity so you
-            can focus on your core business.
+            Supply Stream Corp books and manages your truckload, LTL and drayage freight with vetted carriers, so you can focus on your core business.
           </p>
           <div className="transportation-grid">
             <div className="transportation-card">
               <div className="transportation-card-icon">MP</div>
               <h3 className="transportation-card-title">Mode Planning</h3>
               <p className="transportation-card-text">
-                Strategic mode selection optimizing cost, transit time, and
-                reliability. Evaluate truckload, LTL, intermodal, and
+                We help you choose between truckload, LTL, intermodal, and
                 expedited options for each shipment.
               </p>
             </div>
@@ -78,19 +72,16 @@ export default function TransportationPage() {
             </div>
             <div className="transportation-card">
               <div className="transportation-card-icon">RO</div>
-              <h3 className="transportation-card-title">Route Optimization</h3>
+              <h3 className="transportation-card-title">Load Planning</h3>
               <p className="transportation-card-text">
-                Advanced routing algorithms and load planning to minimize
-                empty miles, reduce fuel costs, and improve on-time delivery
-                performance.
+                We plan pickup and delivery times with the carrier to keep your freight on schedule.
               </p>
             </div>
             <div className="transportation-card">
               <div className="transportation-card-icon">AN</div>
-              <h3 className="transportation-card-title">Analytics &amp; Reporting</h3>
+              <h3 className="transportation-card-title">Shipment Reporting</h3>
               <p className="transportation-card-text">
-                Detailed transportation analytics with cost tracking, KPI
-                dashboards, and actionable insights for continuous improvement.
+                Load updates, documents and cost summaries for your shipments on request.
               </p>
             </div>
           </div>
@@ -106,13 +97,13 @@ export default function TransportationPage() {
               <h3 className="transportation-card-title">Integrated Approach</h3>
               <p className="transportation-card-text">
                 Seamlessly manage all transportation modes through a single
-                point of contact with unified reporting and billing.
+                point of contact with one invoice per load.
               </p>
             </div>
             <div className="transportation-card">
               <h3 className="transportation-card-title">Cost Optimization</h3>
               <p className="transportation-card-text">
-                Leverage our buying power and analytics to reduce
+                We compare carrier rates on each lane to reduce
                 transportation costs while maintaining or improving service
                 levels.
               </p>

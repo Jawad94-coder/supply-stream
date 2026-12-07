@@ -64,8 +64,7 @@ export default function FTL() {
           </p>
           <p className="ftl-section-desc">
             Our carrier network is built to handle both standard and specialized
-            freight with maximum efficiency, real-time visibility, and consistent
-            on-time performance.
+            freight with efficiency, regular shipment updates, and on-time performance.
           </p>
         </div>
       </section>
@@ -111,6 +110,31 @@ export default function FTL() {
                 shipments requiring special handling or permits.
               </p>
             </div>
+            <div className="ftl-card">
+              <div className="ftl-card-icon">CN</div>
+              <h3 className="ftl-card-title">Conestoga</h3>
+              <p className="ftl-card-text">
+                Flatbed trailers with a rolling tarp system that protect cargo
+                from weather while still allowing side and top loading.
+              </p>
+            </div>
+            <div className="ftl-card">
+              <div className="ftl-card-icon">PO</div>
+              <h3 className="ftl-card-title">Power Only</h3>
+              <p className="ftl-card-text">
+                A truck and driver to haul your own trailer, so you can move
+                loaded or empty trailers without adding equipment.
+              </p>
+            </div>
+            <div className="ftl-card">
+              <div className="ftl-card-icon">BS</div>
+              <h3 className="ftl-card-title">Blind Shipments</h3>
+              <p className="ftl-card-text">
+                Shipments where shipper and consignee details stay confidential
+                from each other, protecting your supplier and customer
+                relationships.
+              </p>
+            </div>
           </div>
         </div>
       </section>
@@ -128,10 +152,9 @@ export default function FTL() {
               </p>
             </div>
             <div className="ftl-card">
-              <h3 className="ftl-card-title">Real-Time Tracking</h3>
+              <h3 className="ftl-card-title">Load Tracking</h3>
               <p className="ftl-card-text">
-                GPS-enabled tracking with live shipment visibility, proactive
-                alerts, and exception management for complete control.
+                We check in with the carrier and send you updates from pickup to delivery.
               </p>
             </div>
             <div className="ftl-card">

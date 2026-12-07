@@ -14,14 +14,14 @@ export default function WarehousingStorage() {
           <div className="warehousing-banner-inner">
             <div className="warehousing-banner-item">
               <span className="warehousing-banner-dot" />
-              <span>Strategic Locations</span>
+              <span>Partner Warehouses</span>
             </div>
             <span className="warehousing-banner-sep">|</span>
             <div className="warehousing-banner-item">
               <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor">
                 <path d="M12 2C8 2 4 4 4 8c0 5 8 12 8 12s8-7 8-12c0-4-4-6-8-6zm0 9.5a2.5 2.5 0 110-5 2.5 2.5 0 010 5z" />
               </svg>
-              <span>Real-Time Inventory</span>
+              <span>Cross-Docking</span>
             </div>
             <span className="warehousing-banner-sep">|</span>
             <div className="warehousing-banner-item">
@@ -39,33 +39,28 @@ export default function WarehousingStorage() {
           <div className="warehousing-section-label">OVERVIEW</div>
           <h2 className="warehousing-section-title">Comprehensive Warehousing &amp; Storage</h2>
           <p className="warehousing-section-desc">
-            Supply Stream Corp operates modern warehousing facilities equipped
-            with advanced inventory management systems. Our strategic locations
-            provide efficient distribution capabilities across key markets.
+            Through our network of partner warehouses, Supply Stream Corp arranges storage and distribution for your freight, coordinated with the trucking we book for you.
           </p>
           <div className="warehousing-grid">
             <div className="warehousing-card">
               <div className="warehousing-card-icon">ST</div>
               <h3 className="warehousing-card-title">Storage Solutions</h3>
               <p className="warehousing-card-text">
-                Flexible storage options including dry, climate-controlled, and
-                bonded warehousing with scalable space to meet your changing
-                inventory needs.
+                Dry and climate-controlled storage through vetted partner facilities, with space that fits your inventory needs.
               </p>
             </div>
             <div className="warehousing-card">
               <div className="warehousing-card-icon">IM</div>
               <h3 className="warehousing-card-title">Inventory Management</h3>
               <p className="warehousing-card-text">
-                Real-time inventory tracking with WMS integration, barcode
-                scanning, and cycle counting for accurate stock visibility.
+                Our partner warehouses track your stock, and we keep you updated on what is stored and shipped.
               </p>
             </div>
             <div className="warehousing-card">
               <div className="warehousing-card-icon">PK</div>
               <h3 className="warehousing-card-title">Packing &amp; Kitting</h3>
               <p className="warehousing-card-text">
-                Custom packing, labeling, and kitting services including
+                Packing, labeling and kitting arranged through partner facilities, including
                 bundle assembly, promotional packs, and retail-ready packaging.
               </p>
             </div>
@@ -73,8 +68,7 @@ export default function WarehousingStorage() {
               <div className="warehousing-card-icon">DC</div>
               <h3 className="warehousing-card-title">Distribution</h3>
               <p className="warehousing-card-text">
-                Efficient order fulfillment and distribution with cross-docking
-                capabilities, optimized route planning, and timely delivery.
+                Cross-docking and outbound shipping booked with the same team that handles your trucking.
               </p>
             </div>
           </div>
@@ -87,17 +81,15 @@ export default function WarehousingStorage() {
           <h2 className="warehousing-section-title">Why Supply Stream Corp for Warehousing?</h2>
           <div className="warehousing-grid warehousing-grid-3">
             <div className="warehousing-card">
-              <h3 className="warehousing-card-title">Strategic Locations</h3>
+              <h3 className="warehousing-card-title">Vetted Partner Facilities</h3>
               <p className="warehousing-card-text">
-                Facilities positioned near major transportation hubs and
-                population centers for optimal distribution efficiency.
+                We work with partner warehouses near major transportation hubs.
               </p>
             </div>
             <div className="warehousing-card">
-              <h3 className="warehousing-card-title">Technology-Driven</h3>
+              <h3 className="warehousing-card-title">One Point of Contact</h3>
               <p className="warehousing-card-text">
-                Advanced WMS technology providing real-time visibility,
-                automated reporting, and seamless integration with your systems.
+                One team coordinates your storage and trucking, so you are not chasing multiple vendors.
               </p>
             </div>
             <div className="warehousing-card">

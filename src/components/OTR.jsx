@@ -45,7 +45,7 @@ export default function OTR() {
               <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor">
                 <path d="M12 2C8 2 4 4 4 8c0 5 8 12 8 12s8-7 8-12c0-4-4-6-8-6zm0 9.5a2.5 2.5 0 110-5 2.5 2.5 0 010 5z" />
               </svg>
-              <span>Real-Time Visibility</span>
+              <span>Load Updates</span>
             </div>
             <span className="otr-banner-sep">|</span>
             <div className="otr-banner-item">
@@ -121,7 +121,7 @@ export default function OTR() {
                 <li>Priority Dispatching</li>
                 <li>Team Driver Options</li>
                 <li>Time-Critical Deliveries</li>
-                <li>Real-Time Updates</li>
+                <li>Status Updates</li>
               </ul>
             </div>
             <div className="otr-service-card">
@@ -145,7 +145,7 @@ export default function OTR() {
               </p>
               <ul className="otr-service-list">
                 <li>Reefer Capacity</li>
-                <li>Continuous Temperature Monitoring</li>
+                <li>Temperature Requirements Confirmed with Carrier</li>
                 <li>Compliance-Focused Transportation</li>
                 <li>Nationwide Coverage</li>
               </ul>
@@ -167,9 +167,9 @@ export default function OTR() {
               </p>
             </div>
             <div className="otr-card">
-              <h3 className="otr-card-title">Real-Time Shipment Visibility</h3>
+              <h3 className="otr-card-title">Shipment Updates</h3>
               <p className="otr-card-text">
-                Advanced tracking systems provide shipment updates throughout the transportation
+                We check in with carriers and send shipment updates throughout the transportation
                 process, allowing customers to stay informed at every stage.
               </p>
             </div>
