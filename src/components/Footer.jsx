@@ -69,6 +69,7 @@ export default function Footer() {
                 <li><span>info@supplystreamcorp.com</span></li>
                 <li className="footer-phone"><span>+1 (347) 205-8368</span></li>
                 <li className="footer-phone"><span>1223 DESMOND CT FL 3, BROOKLYN, NY, 11235</span></li>
+                <li className="footer-phone"><span>MC-97727005 · USDOT 4578089</span></li>
               </ul>
               <div className="footer-social">
                 <a href="https://www.linkedin.com/company/supply-stream-corp/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><i className="fab fa-linkedin-in"></i></a>
