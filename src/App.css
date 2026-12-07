@@ -532,7 +532,7 @@ h1, h2, h3, h4, h5, h6 {
 
 .service-cards {
     display: grid;
-    grid-template-columns: repeat(4, 1fr);
+    grid-template-columns: repeat(3, 1fr);
     gap: 30px;
     margin-top: -10px;
 }
@@ -1648,6 +1648,11 @@ h1, h2, h3, h4, h5, h6 {
     }
     .service-cards {
         grid-template-columns: repeat(2, 1fr);
+    }
+    .service-cards .service-card:last-child:nth-child(odd) {
+        grid-column: 1 / -1;
+        justify-self: center;
+        width: calc(50% - 15px);
     }
     .stats-grid {
         gap: 50px;

@@ -24,13 +24,6 @@ export default function Services() {
             <h3 className="service-card-title">End-to-End Transportation</h3>
             <p className="service-card-desc">Effective, efficient shipment options</p>
           </div>
-          <div className="service-card" onClick={() => navigate('/services/warehousing')} style={{cursor: 'pointer'}}>
-            <div className="service-card-icon">
-              <img src="/assets/images/icon-logistics.png" alt="Contract Logistics" />
-            </div>
-            <h3 className="service-card-title">Contract Logistics (Warehousing &amp; Distribution)</h3>
-            <p className="service-card-desc">Holistic logistic management for enhanced efficiency</p>
-          </div>
           <div className="service-card" onClick={() => navigate('/otr')} style={{cursor: 'pointer'}}>
             <div className="service-card-icon">
               <img src="/assets/images/icon-digital.png" alt="Over-the-Road Freight" />
