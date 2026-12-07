@@ -1,4 +1,3 @@
-```jsx
 export default function TermsConditions() {
   return (
     <section
@@ -335,4 +334,3 @@ export default function TermsConditions() {
     </section>
   );
 }
-```
