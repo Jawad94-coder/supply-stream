@@ -1,6 +1,7 @@
 import { useState } from 'react';
 import { Link } from 'react-router-dom';
 import emailjs from '@emailjs/browser';
+import { EMAILJS, assertEmailConfig } from '../emailConfig';
 
 export default function Footer() {
   const [email, setEmail] = useState('');
@@ -18,16 +19,18 @@ export default function Footer() {
     setLoading(true);
 
     try {
+      assertEmailConfig();
       await emailjs.send(
-        import.meta.env.VITE_EMAILJS_SERVICE_ID,
-        import.meta.env.VITE_EMAILJS_TEMPLATE_ID,
+        EMAILJS.serviceId,
+        EMAILJS.templateId,
         { email, message: 'Newsletter subscription', company: 'Supply Stream Corp' },
-        import.meta.env.VITE_EMAILJS_PUBLIC_KEY
+        EMAILJS.publicKey
       );
       setShowModal(true);
       setEmail('');
-    } catch {
-      alert('Something went wrong. Please try again.');
+    } catch (err) {
+      console.error('EmailJS error:', err);
+      alert("Sorry, we couldn't subscribe you right now. Please email info@supplystreamcorp.com or call (347) 205-8368.");
     } finally {
       setLoading(false);
     }

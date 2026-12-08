@@ -21,6 +21,7 @@ import EndToEnd from './components/EndToEnd';
 import PrivacyPolicy from './components/PrivacyPolicy';
 import TermsConditions from './components/TermsConditions';
 import Sitemap from './components/Sitemap';
+import NotFound from './components/NotFound';
 import Footer from './components/Footer';
 import './App.css';
 
@@ -169,6 +170,7 @@ function App() {
           <Route path="/sitemap" element={
             <main><Sitemap /></main>
           } />
+          <Route path="*" element={<main><NotFound /></main>} />
         </Routes>
         <Footer />
       </div>

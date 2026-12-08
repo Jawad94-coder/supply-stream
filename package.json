@@ -1,5 +1,5 @@
 {
-  "name": "yusen-react",
+  "name": "supplystreamcorp",
   "private": true,
   "version": "0.0.0",
   "type": "module",
@@ -11,7 +11,6 @@
   },
   "dependencies": {
     "@emailjs/browser": "^4.4.1",
-    "pdf-parse": "^2.4.5",
     "pdfjs-dist": "^6.0.227",
     "react": "^19.2.6",
     "react-dom": "^19.2.6",

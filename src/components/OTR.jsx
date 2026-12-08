@@ -95,6 +95,8 @@ export default function OTR() {
                 <li>Reduced Handling</li>
                 <li>Increased Security</li>
                 <li>Nationwide Carrier Capacity</li>
+                <li>Dry Van, Flatbed, Conestoga &amp; Power Only</li>
+                <li>Blind Shipments Available</li>
               </ul>
             </div>
             <div className="otr-service-card">

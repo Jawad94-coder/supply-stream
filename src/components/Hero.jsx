@@ -10,7 +10,7 @@ export default function Hero() {
           loop
           preload="auto"
         >
-          <source src="/assets/videos/yusen-logistics-video-211222.mp4" type="video/mp4" />
+          <source src="/assets/videos/hero-video.mp4" type="video/mp4" />
         </video>
         <div className="hero-overlay"></div>
         <div className="hero-content">
