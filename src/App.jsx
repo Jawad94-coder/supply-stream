@@ -1,5 +1,5 @@
 import { useEffect } from 'react';
-import { BrowserRouter, Routes, Route, useLocation } from 'react-router-dom';
+import { BrowserRouter, Routes, Route, Navigate, useLocation } from 'react-router-dom';
 import Header from './components/Header';
 import Hero from './components/Hero';
 import Services from './components/Services';
@@ -21,7 +21,6 @@ import EndToEnd from './components/EndToEnd';
 import PrivacyPolicy from './components/PrivacyPolicy';
 import TermsConditions from './components/TermsConditions';
 import Sitemap from './components/Sitemap';
-import NotFound from './components/NotFound';
 import Footer from './components/Footer';
 import './App.css';
 
@@ -170,7 +169,7 @@ function App() {
           <Route path="/sitemap" element={
             <main><Sitemap /></main>
           } />
-          <Route path="*" element={<main><NotFound /></main>} />
+          <Route path="*" element={<Navigate to="/" replace />} />
         </Routes>
         <Footer />
       </div>
