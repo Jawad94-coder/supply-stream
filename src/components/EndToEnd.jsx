@@ -3,6 +3,7 @@ import { Link } from 'react-router-dom';
 export default function EndToEnd() {
   return (
     <>
+      <h1 className="sr-only">End-to-End Freight Transportation</h1>
       <section className="endtoend-hero">
         <div className="endtoend-hero-bg-wrapper">
           <div className="endtoend-hero-bg-image"></div>

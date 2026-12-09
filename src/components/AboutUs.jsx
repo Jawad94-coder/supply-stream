@@ -79,6 +79,7 @@ export default function AboutUs() {
   return (
     <>
 
+      <h1 className="sr-only">About Supply Stream Corp – Freight Brokerage in Brooklyn, NY</h1>
       {/* Hero */}
       <section style={{ background: 'url(/assets/images/industry/WhatsApp%20Image%202026-06-16%20at%2012.33.21%20AM.jpeg) center/cover no-repeat', height: '90vh', minHeight: 600, position: 'relative', overflow: 'hidden' }}>
         <div className="container">

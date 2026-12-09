@@ -3,6 +3,7 @@ import { Link } from 'react-router-dom';
 export default function WarehousingStorage() {
   return (
     <>
+      <h1 className="sr-only">Warehousing &amp; Storage Solutions</h1>
       <section className="warehousing-storage-hero">
         <div className="warehousing-storage-hero-bg-wrapper">
           <div className="warehousing-storage-hero-bg-image"></div>

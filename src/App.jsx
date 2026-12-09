@@ -106,12 +106,58 @@ const PAGE_TITLES = {
   '/sitemap': 'Sitemap',
 };
 
+const SITE = 'https://supplystreamcorp.com';
+const DEFAULT_DESC = 'Freight brokerage and logistics across the U.S., Canada and Mexico. Supply Stream Corp, Brooklyn, NY: FTL, LTL, drayage, hazmat coordination and more, keeping your business and products moving forward.';
+const PAGE_DESCRIPTIONS = {
+  '/load-tracking': 'Track your shipment with Supply Stream Corp. Get load status updates and proof of delivery from our Brooklyn, NY freight brokerage team.',
+  '/about-us': 'Learn about Supply Stream Corp, a Brooklyn, NY freight brokerage connecting shippers with vetted carriers across the U.S., Canada and Mexico.',
+  '/contact-us': 'Contact Supply Stream Corp for a freight quote. Call +1 (347) 205-8368 or send us a message about FTL, LTL, drayage or hazmat shipments.',
+  '/otr': 'OTR trucking with Supply Stream Corp: reliable over-the-road capacity and nationwide coverage with dry van, flatbed, conestoga and power only.',
+  '/services/drayage': 'Port and rail drayage services from Supply Stream Corp. Container moves coordinated with vetted carriers and load updates.',
+  '/services/ftl': 'Full truckload (FTL) freight services from Supply Stream Corp: dedicated trucks, vetted carriers and competitive rates across North America.',
+  '/services/hazmat': 'Hazardous materials (HAZMAT) transportation coordinated by Supply Stream Corp with certified, compliant carriers.',
+  '/services/warehousing': 'Warehousing services through vetted partner facilities: storage, inventory management, distribution and fulfillment.',
+  '/services/warehousing-storage': 'Warehousing and storage solutions from Supply Stream Corp, including cross-docking and inventory management through partner facilities.',
+  '/services/transportation': 'Transportation services from Supply Stream Corp: FTL, LTL, drayage and cross-border freight across the U.S., Canada and Mexico.',
+  '/services/supply-chain': 'Supply chain freight coordination: shipment planning, carrier sourcing and visibility from Supply Stream Corp.',
+  '/services/end-to-end': 'End-to-end freight transportation from first mile to final mile, coordinated by Supply Stream Corp in Brooklyn, NY.',
+  '/privacy-policy': 'Read the Supply Stream Corp privacy policy.',
+  '/terms-and-conditions': 'Read the Supply Stream Corp terms and conditions.',
+  '/sitemap': 'Sitemap of all pages on the Supply Stream Corp website.',
+};
+
+function setMeta(attr, key, value) {
+  let el = document.head.querySelector(`meta[${attr}="${key}"]`);
+  if (!el) {
+    el = document.createElement('meta');
+    el.setAttribute(attr, key);
+    document.head.appendChild(el);
+  }
+  el.setAttribute('content', value);
+}
+
 function ScrollToTop() {
   const { pathname } = useLocation();
   useEffect(() => {
     window.scrollTo(0, 0);
     const t = PAGE_TITLES[pathname];
-    document.title = !t || pathname === '/' ? PAGE_TITLES['/'] : `${t} | Supply Stream Corp – Brooklyn, NY`;
+    const title = !t || pathname === '/' ? PAGE_TITLES['/'] : `${t} | Supply Stream Corp – Brooklyn, NY`;
+    const desc = PAGE_DESCRIPTIONS[pathname] || DEFAULT_DESC;
+    const url = SITE + pathname;
+    document.title = title;
+    setMeta('name', 'description', desc);
+    setMeta('property', 'og:title', title);
+    setMeta('property', 'og:description', desc);
+    setMeta('property', 'og:url', url);
+    setMeta('name', 'twitter:title', title);
+    setMeta('name', 'twitter:description', desc);
+    let canon = document.head.querySelector('link[rel="canonical"]');
+    if (!canon) {
+      canon = document.createElement('link');
+      canon.setAttribute('rel', 'canonical');
+      document.head.appendChild(canon);
+    }
+    canon.setAttribute('href', url);
   }, [pathname]);
   return null;
 }

@@ -3,6 +3,7 @@ import { Link } from 'react-router-dom';
 export default function SupplyChainPage() {
   return (
     <>
+      <h1 className="sr-only">Supply Chain Freight Coordination</h1>
       <section className="supplychain-hero">
         <div className="supplychain-hero-bg-wrapper">
           <div className="supplychain-hero-bg-image"></div>

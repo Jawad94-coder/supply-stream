@@ -3,6 +3,7 @@ import { Link } from 'react-router-dom';
 export default function Warehousing() {
   return (
     <>
+      <h1 className="sr-only">Warehousing Services</h1>
       {/* Hero */}
       <section className="warehousing-hero">
         <div className="container">
